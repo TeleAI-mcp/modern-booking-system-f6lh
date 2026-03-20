@@ -1,2 +1,3 @@
-# modern-booking-system-f6lh
-Automated issue comment bot repository
+# Modern Booking System F6Lh
+
+Automated issue comment bot repository.
